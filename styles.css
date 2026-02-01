@@ -1,0 +1,34 @@
+*{
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Playwrite IN Guides", cursive;
+  height: 100vh;
+  background-color: #5bff9a;
+  display: flex;
+  justify-content: center;
+}
+
+.tarjeta-contenedor {
+  position: relative;
+  border: 1px solid rgb(255, 255, 255);
+  width: 450px;
+}
+
+.foto-usuario {
+  position: absolute;
+  top: 20px;
+  left: 125px;
+}
+
+.foto-usuario img {
+  border-radius: 50%;
+  width: 70px;
+  border: 6px solid white;
+}
+
+.tarjeta {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
